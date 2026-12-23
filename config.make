@@ -1,15 +1,15 @@
-###########################################################################################################
-#                               THIS FILE WAS AUTO-GENERATED - DO NOT EDIT                                #
-###########################################################################################################
+############################################################################################################################################
+###############################################  THIS FILE WAS AUTO-GENERATED - DO NOT EDIT  ###############################################
+############################################################################################################################################
 
-# VUEngine based plugins that the project uses
-PLUGINS 						= vuengine//states/splash/AdjustmentScreenVUEngine
-
-# Compiler's output
-COMPILER_OUTPUT					= c
+# VUEngine plugins which the project uses
+PLUGINS							= platforms//VirtualBoy \
+								  vuengine//actors/LowPowerActor \
+								  vuengine//other/LowPowerIndicator \
+								  vuengine//states/splash/AdjustmentScreenVUEngine \
+								  vuengine//states/splash/SplashScreen
 
 # Optimization level
-# Do not use O3 for multiplayer games, it causes unexpected out of sync behaviour when framerate drops
 OPTIMIZATION					= Os
 
 # Frame pointer's usage
@@ -32,20 +32,17 @@ USE_PROLOG_FUNCTIONS			= 0
 # taking into account that the Param Table's last address normally is 0x0003D800, where
 # the WORLD attributes start.
 
-# valid options are [/.bss/.sbss/.dram_bss/.sram_bss]
-MEMORY_POOL_SECTION			 	= .sdata
-# valid options are [/.bss/.sbss/.dram_bss/.sram_bss]
-NON_INITIALIZED_DATA_SECTION	= .sbss
 # valid options are [/.data/.sdata/.dram_data/.sram_data]
-INITIALIZED_DATA_SECTION		= .sdata
+MEMORY_POOL_SECTION					= .sdata
 # valid options are [/.bss/.sbss/.dram_bss/.sram_bss]
-STATIC_SINGLETONS_DATA_SECTION	= .dram_bss
+NON_INITIALIZED_GLOBAL_DATA_SECTION	= .sbss
+# valid options are [/.data/.sdata/.dram_data/.sram_data]
+INITIALIZED_GLOBAL_DATA_SECTION		= .sdata
 # valid options are [/.bss/.sbss/.dram_bss/.sram_bss]
-VIRTUAL_TABLES_DATA_SECTION		= .dram_bss
+STATIC_SINGLETONS_DATA_SECTION		= .dram_bss
+# valid options are [/.bss/.sbss/.dram_bss/.sram_bss]
+VIRTUAL_TABLES_DATA_SECTION			= .dram_bss
 
 # Size of variables to be loaded in the .sdata section
 # Not working properly because rosdata is used instead of rodata section
-# MSDA_SIZE						= 0
-
-# Scramble binary
-SCRAMBLE_BINARY					= 0
+# MSDA_SIZE							= 0

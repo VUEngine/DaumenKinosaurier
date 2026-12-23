@@ -1,0 +1,110 @@
+{
+	"_id": "112u7klxPA7t1mtR",
+	"_version": "0.7.0",
+	"animations": {
+		"default": 0,
+		"multiframe": false,
+		"totalFrames": 1
+	},
+	"components": {
+		"animations": [],
+		"bodies": [],
+		"children": [],
+		"colliders": [],
+		"mutators": [],
+		"sounds": [],
+		"sprites": [
+			{
+				"_imageData": {
+					"images": [
+						{
+							"animation": {
+								"frames": 1
+							},
+							"maps": [
+								{
+									"data": "H4sIAAAAAAAAA4tWMgACJR0QZQihjGhAGUMoEwhlCqHMIJQ5hLKAUJYQyhFCOUEoZwjlAqFcIZQbmDI0UIoFABCpjc7FAAAA",
+									"height": 2,
+									"name": "copyright",
+									"width": 14
+								}
+							],
+							"tiles": {
+								"count": 17,
+								"data": "H4sIAAAAAAAAA5WRwY1DMQhEe8l5D7YEooERTUTbfxsZw/g7P9JqFV/8QGMY8PMxdB4/f6D7P4I7zi+0V4vwkbBCgIiTxfYgQWIGQ28EfGJnUbg8SBCecJ5CIAAou0J5kAAjkq+EbBtCE5Z2uBHZNmc/m6w1uy5luVzs2dQ40kgmzIjGsGiU1Hp4qC4p5XeVd1x+t4Cr8YNL38/qfMyWyI2avhE4fs8e/L6HUPa+h5rNZrrN+gsiw9qvBVF16dbULWO38HTuoeryQuObB9rFO8IhXHzXDv7A6lLZWIiTvf5iCX5f7yI71O0CAAA=",
+								"name": "copyright"
+							}
+						}
+					]
+				},
+				"bgmapMode": "Bgmap",
+				"colorMode": 0,
+				"compression": "none",
+				"displacement": {
+					"parallax": 0,
+					"x": 0,
+					"y": 20,
+					"z": 0
+				},
+				"displayMode": "Mono",
+				"displays": "ON",
+				"imageProcessingSettings": {
+					"colorDistanceFormula": "euclidean",
+					"imageQuantizationAlgorithm": "nearest",
+					"minimumColorDistanceToDither": 0,
+					"serpentine": false
+				},
+				"isAnimated": false,
+				"manipulationFunction": "",
+				"name": "Copyright",
+				"optimizeTiles": true,
+				"section": "rom",
+				"shareTiles": true,
+				"sourceType": "image",
+				"texture": {
+					"files": [
+						"copyright.png"
+					],
+					"files2": [],
+					"flip": {
+						"x": false,
+						"y": false
+					},
+					"padding": {
+						"x": 0,
+						"y": 0
+					},
+					"palette": 1,
+					"recycleable": false,
+					"repeat": {
+						"mode": "1x1",
+						"size": {
+							"x": 0,
+							"y": 0
+						},
+						"x": false,
+						"y": false
+					}
+				},
+				"transparency": "None"
+			}
+		],
+		"wireframes": []
+	},
+	"extraProperties": {
+		"extraInfo": "",
+		"pixelSize": {
+			"x": 0,
+			"y": 0,
+			"z": 0
+		}
+	},
+	"inGameType": "None",
+	"logic": {
+		"configuration": {},
+		"customAllocator": ""
+	},
+	"sprites": {
+		"type": "Bgmap"
+	}
+}

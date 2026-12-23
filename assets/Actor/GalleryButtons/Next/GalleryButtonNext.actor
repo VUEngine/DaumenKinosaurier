@@ -1,0 +1,194 @@
+{
+	"_id": "UgwKUcgyPjdVzwqR",
+	"_version": "0.7.0",
+	"animations": {
+		"default": 0,
+		"multiframe": false,
+		"totalFrames": 2
+	},
+	"components": {
+		"animations": [
+			{
+				"callback": "",
+				"cycles": 16,
+				"frames": [
+					0,1
+				],
+				"loop": true,
+				"name": "Default"
+			}
+		],
+		"bodies": [],
+		"children": [],
+		"colliders": [],
+		"mutators": [],
+		"sounds": [],
+		"sprites": [
+			{
+				"_imageData": {
+					"images": [
+						{
+							"animation": {
+								"frames": 2
+							},
+							"maps": [
+								{
+									"data": "H4sIAAAAAAAAAyXNpxWAUAAEwV6+RnBkJLEJHv23QZg1I/cq9VupPoIGLTr0GDBiwowFKzbsOHD+xC9+8Ytf/OIXv4zlfgCo3woKqQAAAA==",
+									"height": 4,
+									"name": "GalleryButtonNextLeft",
+									"width": 6
+								}
+							],
+							"tiles": {
+								"count": 24,
+								"data": "H4sIAAAAAAAAA9WS0Q2DMAxEd+G7HxaRG+XTYLxE1f3X6NkxKNAyQCOduIgL5J38mijX9JjMDsuVyHW2Q5ZKT4dlc3nWWA26ZH/airBh3WeLrbtVVrL4RVuPgEglwR72iadv07riYyKZnQUWimPcZmncLfsWVoGoHXOwftpBzzfjyqxQJ66w9chegfAaca1JDNltNprM+rQqDU1+ZQdMgMOy24YPSIsevDy2lZI4MTd0sHVbVKT0SgLSlM+/+It5sHEeAG85DwvmYYn7iqyuHbNnC4og2xzeUE32sEl7uv5wHgZMBnzaqKT34EVlO4nJAX8QeyWneUA77w9+7d4XIQQAAA==",
+								"name": "GalleryButtonNextLeft"
+							}
+						}
+					]
+				},
+				"bgmapMode": "Bgmap",
+				"colorMode": 0,
+				"compression": "none",
+				"displacement": {
+					"parallax": 0,
+					"x": 0,
+					"y": 0,
+					"z": 0
+				},
+				"displayMode": "Mono",
+				"displays": "LON",
+				"imageProcessingSettings": {
+					"colorDistanceFormula": "euclidean",
+					"imageQuantizationAlgorithm": "nearest",
+					"minimumColorDistanceToDither": 0,
+					"serpentine": false
+				},
+				"isAnimated": true,
+				"manipulationFunction": "",
+				"name": "GalleryButtonNextLeft",
+				"optimizeTiles": false,
+				"section": "rom",
+				"shareTiles": true,
+				"sourceType": "image",
+				"texture": {
+					"files": [
+						"GalleryButtonNextLeft.png"
+					],
+					"files2": [],
+					"flip": {
+						"x": false,
+						"y": false
+					},
+					"padding": {
+						"x": 0,
+						"y": 0
+					},
+					"palette": 1,
+					"recycleable": false,
+					"repeat": {
+						"mode": "1x1",
+						"size": {
+							"x": 0,
+							"y": 0
+						},
+						"x": false,
+						"y": false
+					}
+				},
+				"transparency": "None"
+			},
+			{
+				"_imageData": {
+					"images": [
+						{
+							"animation": {
+								"frames": 2
+							},
+							"maps": [
+								{
+									"data": "H4sIAAAAAAAAAyXNpxWAUAAEwV6+RnBkJLEJHv23QZg1I/cq9VupPoIGLTr0GDBiwowFKzbsOHD+xC9+8Ytf/OIXv4zlfgCo3woKqQAAAA==",
+									"height": 4,
+									"name": "GalleryButtonNextRight",
+									"width": 6
+								}
+							],
+							"tiles": {
+								"count": 24,
+								"data": "H4sIAAAAAAAAA9VSQQ6DMAz7C+cdKlVpxDEQ8olp///GnLR0lMEDqBThCJPUxu8ptTO9JrMOiVPyGuGBm3JlByTzcq6RGurEvYQMsuHcc7OtO1TSZLFC1k4QWZKg98V4FrQNesWwTRo3iwg6AdxkLmipQvIWUCFRq8wD9K9d6HgzYiJFVcUMyJ17FoTXoCs3xSi75YaTzT5lTQcn/+f+ZMIHwDkgBohw/E0YRRbuuMQm0+CDVpi1SC5hSYg0pXHFI/JgxzxAfFWMLKxykYd+yYwsJNukWkIej9GoB+eBIg8tGp6HZc+DDHmgEN8VuyXNh5oHuPP5AovjNUkhBAAA",
+								"name": "GalleryButtonNextRight"
+							}
+						}
+					]
+				},
+				"bgmapMode": "Bgmap",
+				"colorMode": 0,
+				"compression": "none",
+				"displacement": {
+					"parallax": 0,
+					"x": 0,
+					"y": 0,
+					"z": 0
+				},
+				"displayMode": "Mono",
+				"displays": "RON",
+				"imageProcessingSettings": {
+					"colorDistanceFormula": "euclidean",
+					"imageQuantizationAlgorithm": "nearest",
+					"minimumColorDistanceToDither": 0,
+					"serpentine": false
+				},
+				"isAnimated": true,
+				"manipulationFunction": "",
+				"name": "GalleryButtonNextRight",
+				"optimizeTiles": false,
+				"section": "rom",
+				"shareTiles": true,
+				"sourceType": "image",
+				"texture": {
+					"files": [
+						"GalleryButtonNextRight.png"
+					],
+					"files2": [],
+					"flip": {
+						"x": false,
+						"y": false
+					},
+					"padding": {
+						"x": 0,
+						"y": 0
+					},
+					"palette": 1,
+					"recycleable": false,
+					"repeat": {
+						"mode": "1x1",
+						"size": {
+							"x": 0,
+							"y": 0
+						},
+						"x": false,
+						"y": false
+					}
+				},
+				"transparency": "None"
+			}
+		],
+		"wireframes": []
+	},
+	"extraProperties": {
+		"extraInfo": "",
+		"pixelSize": {
+			"x": 0,
+			"y": 0,
+			"z": 0
+		}
+	},
+	"inGameType": "None",
+	"logic": {
+		"configuration": {},
+		"customAllocator": ""
+	},
+	"sprites": {
+		"type": "Bgmap"
+	}
+}

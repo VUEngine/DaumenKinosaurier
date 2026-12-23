@@ -1,0 +1,120 @@
+{
+	"_id": "UFjHhE3iOB3VwqHM",
+	"_version": "0.7.0",
+	"animations": {
+		"default": 0,
+		"multiframe": false,
+		"totalFrames": 3
+	},
+	"components": {
+		"animations": [
+			{
+				"callback": "",
+				"cycles": 4,
+				"frames": [
+					0,1,2,1
+				],
+				"loop": true,
+				"name": "Default"
+			}
+		],
+		"bodies": [],
+		"children": [],
+		"colliders": [],
+		"mutators": [],
+		"sounds": [],
+		"sprites": [
+			{
+				"_imageData": {
+					"images": [
+						{
+							"animation": {
+								"frames": 3
+							},
+							"maps": [
+								{
+									"data": "H4sIAAAAAAAAA4tWMgACJR0QZQihjJRiAahq6eoWAAAA",
+									"height": 3,
+									"name": "MenuCursor",
+									"width": 1
+								}
+							],
+							"tiles": {
+								"count": 3,
+								"data": "H4sIAAAAAAAAA4tWMoACJR0g09TEwMDQBMY0NIUwQcAQwYSoNTQFMkzhTFMIEwyQmBC1EGNhTKCxcAUg0VgAb5Gnp4UAAAA=",
+								"name": "MenuCursor"
+							}
+						}
+					]
+				},
+				"bgmapMode": "Bgmap",
+				"colorMode": 0,
+				"compression": "none",
+				"displacement": {
+					"parallax": 0,
+					"x": 0,
+					"y": 0,
+					"z": 0
+				},
+				"displayMode": "Mono",
+				"displays": "ON",
+				"imageProcessingSettings": {
+					"colorDistanceFormula": "euclidean",
+					"imageQuantizationAlgorithm": "nearest",
+					"minimumColorDistanceToDither": 0,
+					"serpentine": false
+				},
+				"isAnimated": true,
+				"manipulationFunction": "",
+				"name": "MenuCursor",
+				"optimizeTiles": false,
+				"section": "rom",
+				"shareTiles": true,
+				"sourceType": "image",
+				"texture": {
+					"files": [
+						"MenuCursor.png"
+					],
+					"files2": [],
+					"flip": {
+						"x": false,
+						"y": false
+					},
+					"padding": {
+						"x": 0,
+						"y": 0
+					},
+					"palette": 1,
+					"recycleable": false,
+					"repeat": {
+						"mode": "1x1",
+						"size": {
+							"x": 0,
+							"y": 0
+						},
+						"x": false,
+						"y": false
+					}
+				},
+				"transparency": "None"
+			}
+		],
+		"wireframes": []
+	},
+	"extraProperties": {
+		"extraInfo": "",
+		"pixelSize": {
+			"x": 0,
+			"y": 0,
+			"z": 0
+		}
+	},
+	"inGameType": "None",
+	"logic": {
+		"configuration": {},
+		"customAllocator": ""
+	},
+	"sprites": {
+		"type": "Bgmap"
+	}
+}

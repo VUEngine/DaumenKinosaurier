@@ -1,6 +1,6 @@
-/*/////////////////////////////////////////////////////////////////////////////////////////////////////////
-//                              THIS FILE WAS AUTO-GENERATED - DO NOT EDIT                               //
-/////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/*//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////  THIS FILE WAS AUTO-GENERATED - DO NOT EDIT  ///////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
 
 OUTPUT_FORMAT("elf32-v810", "elf32-v810", "elf32-v810")
 OUTPUT("a.elf") /* force elf format output */
@@ -11,7 +11,7 @@ SEARCH_DIR(.);
 
 MEMORY
 {
-	dram (!r) : ORIGIN = 0x00037800, LENGTH = 24k
+	dram (!r) : ORIGIN = 0x00035800, LENGTH = 32k
 	wram (!r) : ORIGIN = 0x05000000, LENGTH = 64k
 	exp  (r)  : ORIGIN = 0x04000000, LENGTH = 16M
 	sram (!r) : ORIGIN = 0x06000000, LENGTH = 16M
@@ -40,14 +40,14 @@ SECTIONS
 		PROVIDE (__expDataEnd = .);
 	} >exp = 0xFF
 
-	.text __textVma :
+	.text __textVma : SUBALIGN(4)
 	{
 		PROVIDE (__textStart = .);
 		*(.text*)
 		PROVIDE (__textEnd = .);
 	} >rom = 0xFF
 
-	.rodata :
+	.rodata : SUBALIGN(4)
 	{
 		PROVIDE (__stringsStart = .);
 		*(.strings*)
@@ -55,54 +55,65 @@ SECTIONS
 		*(.rodata*)
 	} >rom = 0xFF
 
-	v = .;
+	v = . + 0x20;
 
 	/* Ram memory */
 	__dataLma = .;
-	.data __dataVma : AT(__dataLma)
+	.sdata __dataVma : AT(__dataLma) SUBALIGN(4)
 	{
 		PROVIDE (__dataStart = .);
-		*(.data*)
-	} >wram = 0xFF
-
-	.sdata ALIGN(2):
-	{
 		PROVIDE (__gp = . + 0x8000);
 		*(.sdata*)
+	} >wram = 0xFF
+
+	.data ALIGN(2):
+	{
+		*(.data*)
 		PROVIDE (__dataEnd = .);
 	} >wram = 0xFF
 
-	.dram_data __dramVma : AT(v + SIZEOF(.data) + SIZEOF(.sdata))
+	.dram_data __dramVma : AT(v + SIZEOF(.data) + SIZEOF(.sdata)) SUBALIGN(4)
 	{
-		PROVIDE (__dram_dirty_start = .);
+		PROVIDE (__dramDirtyStart = .);
 		*(.dram_dirty*)
 		PROVIDE (__dramDataStart = .);
 		*(.dram_data*)
-		PROVIDE (__dram_dataEnd = .);
+		PROVIDE (__dramDataEnd = .);
 	} >dram = 0xFF
 
-	.sram_data __sramVma : AT(v + SIZEOF(.data) + SIZEOF(.sdata) + SIZEOF(.dram_data)) SUBALIGN(2)
+	.sram_data __sramVma : AT(v + SIZEOF(.data) + SIZEOF(.sdata) + SIZEOF(.dram_data)) SUBALIGN(4)
 	{
+    	. = ALIGN(4);  /* Align the location counter inside the section */
 		PROVIDE (__sramDataStart = .);
 		*(.sram_data*)
 		PROVIDE (__sramDataEnd = .);
 	} >sram = 0xFF
 
-	.sbss (NOLOAD):
+	/* Neither copied nor cleared by crt0: state that must survive a soft reset (for example, a test
+	   runner's progress). Keep it below .sbss so the stack-headroom check against _bssEnd protects it. */
+	.noinit (NOLOAD): SUBALIGN(4)
+	{
+		PROVIDE (__noinitStart = .);
+		*(.noinit*)
+		PROVIDE (__noinitEnd = .);
+	} >wram
+
+	.sbss (NOLOAD): SUBALIGN(4)
 	{
 		PROVIDE (__bssStart = .);
 		*(.sbss*)
 		*(.scommon*)
 	} >wram = 0xFF
 
-	.bss (NOLOAD):
+	.bss (NOLOAD): SUBALIGN(4)
 	{
 		*(.bss*)
 		*(COMMON)
 		PROVIDE (__bssEnd = .);
+		PROVIDE (_end = __bssEnd);
 	} >wram = 0xFF
 
-	.dram_bss (NOLOAD): AT(__dram_dataEnd)
+	.dram_bss (NOLOAD): AT(__dramDataEnd) SUBALIGN(4)
 	{
 		PROVIDE(__dramBssStart = .);
 		*(.dram_bss*)
@@ -110,8 +121,9 @@ SECTIONS
 	} >dram = 0xFF
 
 	/* SRAM Work RAM */
-	.sram_bss (NOLOAD): SUBALIGN(2)
+	.sram_bss (NOLOAD): SUBALIGN(4)
 	{
+    	. = ALIGN(4);  /* Align the location counter inside the section */
 		PROVIDE(__sramBssStart = .);
 		*(.sram_bss*)
 		PROVIDE(__sramBssEnd = .);

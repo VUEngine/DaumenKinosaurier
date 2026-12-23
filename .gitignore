@@ -1,5 +1,7 @@
+.DS_Store
 .history
 .vscode/ipch
-build
+build/
+screenshots/
 v810_err.txt
-.DS_Store
+*.vb
